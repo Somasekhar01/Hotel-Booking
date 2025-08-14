@@ -15,11 +15,7 @@ li {
 a {
   text-decoration: none;
 }
-.container {
-  max-width: 80%;
-  margin: auto;
-}
-.head_container {
+.home-head-container {
   max-width: 90%;
   margin: auto;
 }
@@ -34,18 +30,18 @@ header nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  background-color: #ffffff08;
   padding-top: 20px;
 }
-.hambuger {
-  display: none;
-}
+/* Removed duplicate .hambuger rule to avoid confusion */
 .bar {
   display: block;
   width: 25px;
   height: 3px;
   margin: 5px auto;
   transition: all 0.3s ease-in-out;
-  background-color: #fff;
+  background-color: #ffffff08; /* line 37 */
+
 }
 header ul {
   display: flex;
@@ -58,7 +54,7 @@ header ul li {
 header ul li a {
   font-size: 1.2rem;
   font-weight: 400;
-  color: white;
+  color: rgb(255, 252, 252);
   transition: 0.5s;
 }
 header ul li a:hover {
@@ -71,7 +67,6 @@ header ul li a:hover {
     left: -100%;
     top: 5rem;
     flex-direction: column;
-    background-color: #fff;
     width: 100%;
     border-radius: 10px;
     text-align: center;
@@ -113,7 +108,7 @@ header ul li a:hover {
 }
 .home .text {
   max-width: 50%;
-  color: white;
+  color: rgb(0, 0, 0);
   margin: 20% 0 0 10%;
 }
 .home h1 {
@@ -169,7 +164,7 @@ button {
   margin-top: 5%;
   width: 100%;
   height: 20vh;
-  color: white;
+  color: rgb(255, 255, 255);
 }
 .book .input {
   background: brown;
@@ -186,10 +181,10 @@ input {
   outline: none;
   background: brown;
   margin-top: 20px;
-  color: white;
+  color: rgb(0, 0, 0);
 }
 ::placeholder {
-  color: white;
+  color: rgb(13, 13, 13);
 }
 .book .search {
   width: 20%;
@@ -211,7 +206,7 @@ input {
   width: 50%;
 }
 .about {
-  margin-bottom: 50px;
+  margin-top: 72px;
 }
 .about .img {
   position: relative;
@@ -230,21 +225,23 @@ input {
 }
 .heading {
   position: relative;
+  
 }
 .heading::after {
-  position: absolute;
+  /* position: absolute; */
   top: 0;
   left: 0;
   content: '';
   width: 100px;
   height: 4px;
-  background: #C1B086;
+  /* background: #C1B086; */
 }
 .heading h5 {
-  font-weight: 400;
-  letter-spacing: 2px;
+  font-size: medium;
+  font-weight: 600;
+  letter-spacing: 1px;
   padding-top: 20px;
-  color: #5f5f5f;
+  color: #f91c1c;
 }
 .heading h2 {
   font-size: 30px;
@@ -255,7 +252,7 @@ input {
 .heading p {
   margin-bottom: 20px;
   line-height: 25px;
-  color: #5f5f5f;
+  color: #000000;
   margin: 0 0 20px 50px;
 }
 .heading .btn1 {
@@ -312,6 +309,35 @@ input {
 }
 .room .box {
   box-shadow: 0 13px 43px 0 rgb(37 46 89/10%);
+}
+.room .box .text {
+  display: block;
+  padding-bottom: 0;
+  min-height: unset;
+  height: unset;
+  align-items: unset;
+  justify-content: unset;
+}
+.room .text h3, .room .text p .price-box, .room .text .price-box {
+  display: block;
+  margin: 0 0 4px 0;
+  vertical-align: baseline;
+}
+.room .text .price-box {
+  margin-left: 0;
+}
+.room .text h3 {
+  margin-right: 0;
+}
+.room .text .price-box {
+  margin-left: 16px;
+}
+.room .text .room-title-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 8px;
 }
 .room .text {
   padding: 20px;
@@ -442,6 +468,9 @@ footer li:hover {
   color: #C1B086;
   cursor: pointer;
 }
+footer .container .box:nth-child(2) {
+  margin-left: 80px;
+}
 @media only screen and (max-width:768px) {
   .home .box .text {
     max-width: 100%;
@@ -515,4 +544,227 @@ footer li:hover {
   .restaurant .flex {
     flex-direction: column-reverse;
   }
+}
+.price-box {
+  display: inline-block;
+  background: #ffe066; /* Brighter yellow background */
+  color: #222;
+  font-weight: bold;
+  padding: 8px 18px;
+  border-radius: 18px;
+  font-size: 1.1em;
+  box-shadow: 0 2px 8px rgba(255,224,102,0.18);
+  margin-left: 16px;
+  margin-top: 0;
+  margin-bottom: 0;
+  letter-spacing: 1px;
+  vertical-align: middle;
+}
+.room .text h3 {
+  display: inline-block;
+  vertical-align: middle;
+  margin-bottom: 0;
+}
+.room .text p .price-box {
+  margin-left: 16px;
+}
+/* Cute SEARCH button styles */
+.book .search input[type=submit] {
+  background: #4fc3f7;
+  color: #fff;
+  font-size: 1.1em;
+  font-weight: 600;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 36px;
+  box-shadow: 0 2px 8px rgba(79,195,247,0.15);
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+  outline: none;
+  letter-spacing: 1px;
+}
+.book .search input[type=submit]:hover, .book .search input[type=submit]:focus {
+  background: #1976d2;
+  box-shadow: 0 4px 16px rgba(25,118,210,0.18);
+  transform: translateY(-2px) scale(1.04);
+}
+/* Premium Navbar Styles */
+.header {
+  background: #ffffff00;
+  box-shadow: 0 4px 24px 0 rgba(44,83,100,0.10);
+}
+.header nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+  height: 72px;
+}
+.header .logo {
+  color: #1976d2;
+  background: none;
+  -webkit-text-fill-color: initial;
+  background-clip: initial;
+}
+.nav-menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-menu li {
+  display: flex;
+  align-items: center;
+}
+.nav-link {
+  color: #000000;
+  font-size: 1.15em;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(44,83,100,0.04);
+}
+.nav-link:hover, .nav-link:focus {
+  background: #dadddd;
+  color: #000000;
+}
+.hambuger {
+  display: none;
+}
+@media (max-width: 768px) {
+  .header nav {
+    flex-direction: column;
+    height: auto;
+    padding: 0 10px;
+  }
+  .nav-menu {
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+    background: #fff;
+    position: absolute;
+    left: 0;
+    top: 72px;
+    display: none;
+  }
+  .nav-menu.active {
+    display: flex;
+  }
+  .nav-link {
+    width: 100%;
+    text-align: left;
+    padding: 18px 28px;
+    border-radius: 0;
+  }
+  .hambuger {
+    display: block;
+    cursor: pointer;
+  }
+}
+.section-gap {
+  margin-bottom: 60px;
+}
+.home-container {
+  max-width: 80%;
+  margin: auto;
+}
+
+.about-container {
+  max-width: 80%;
+  margin: auto;
+}
+
+.room-container {
+  max-width: 80%;
+  margin: auto;
+}
+
+.gallery-container {
+  max-width: 80%;
+  margin: auto;
+}
+
+.footer-container {
+  max-width: 80%;
+  margin: auto;
+}
+.container {
+  max-width: 80%;
+  margin: auto;
+}
+.readmore-gap {
+  margin-top: 24px;
+}
+.booking-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: #fff;
+  font-size: 1em;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+.booking-input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+.booking-input[type='date'],
+.booking-input[type='date']::-webkit-input-placeholder {
+  color: #000;
+}
+.booking-input[type='date']::-webkit-datetime-edit {
+  color: #000;
+}
+.booking-input[type='date']::-moz-placeholder {
+  color: #000;
+}
+.booking-input[type='date']::placeholder {
+  color: #000;
+}
+.booking-input[type='number'],
+.booking-input[type='number']::-webkit-input-placeholder {
+  color: #000;
+}
+.booking-input[type='number']::-webkit-datetime-edit {
+  color: #000;
+}
+.booking-input[type='number']::-moz-placeholder {
+  color: #000;
+}
+.booking-input[type='number']::placeholder {
+  color: #000;
+}
+.booking-input,
+.booking-input select {
+  margin-top: 10px;
+}
+.footer-center {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+.footer-center ul {
+  display: inline-block;
+  text-align: left;
+  margin: 0 auto;
+}
+.footer-center .thanks-premium {
+  font-size: 1.5em;
+  color: #0e0e0e;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin: 16px 0 8px 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: block;
+}
+.footer-center .thanks-premium + p {
+  margin-top: 18px;
+}
+.footer-center img {
+  margin-bottom: 4px;
 }

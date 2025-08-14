@@ -4,11 +4,17 @@
     <meta charset="utf-8">
     <title>Heaven Resort Login</title>
     <link rel="stylesheet" href="Login.css">
+    <script>
+      function showSuccess(event) {
+        event.preventDefault(); // prevent actual form submission
+        alert("Login Successfully!");
+      }
+    </script>
   </head>
   <body>
     <div class="center">
       <h1>LOGIN</h1>
-      <form method="post">
+      <form method="post" onsubmit="showSuccess(event)">
         <div class="txt_field">
           <input type="text" required>
           <span></span>

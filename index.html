@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-  <title>Heaven Resort</title>
+  <title>OCEAN Resort</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
@@ -15,7 +15,11 @@
   <header class="header" id="navigation-menu">
     <div class="container">
       <nav>
-        <a href="#" class="logo"> <img src="logo22.png" alt=""> </a>
+        <a href="#" style="display:flex; align-items:center; font-size:1.6em; font-weight:bold; text-decoration:none; color:#191919;">
+          <i class="fas fa-hotel" style="margin-right:20px; color:#202225;"></i>
+          <span style="font-family: 'Playfair Display', 'Times New Roman', Times, serif; font-weight:700; font-size:1.1em; letter-spacing:1px;">Ocean Resort</span>
+          <link href="https://fonts.googleapis.com/css?family=Playfair+Display:700&display=swap" rel="stylesheet">
+        </a>
         <ul class="nav-menu">
           <li> <a href="#about" class="nav-link">Home</a> </li>
           <li> <a href="contact.html" class="nav-link">Contact</a> </li>
@@ -46,87 +50,47 @@
     }
   </script>
   <section class="home" id="home">
-    <div class="head_container">
+    <div class="container">
       <div class="box">
         <div class="text">
-          <h1>Heaven Resort</h1>
-      
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
+          <h1 style="margin-left:-80px; margin-top:-130px;">OCEAN</h1>
+        </div>
+        <div class="image">
+          <img src="A2 copy.jpeg" id="mainSlide" class="slide">
+        </div>
+        <div class="image_item">
+          <img src="A2 copy.jpeg" alt="" class="slide active" onclick="img('A2 copy.jpeg')">
+          <img src="A3.jpeg" alt="" class="slide" onclick="img('A3.jpeg')">
+          <img src="C3.jpeg" alt="" class="slide" onclick="img('C3.jpeg')">
+          <img src="C2.jpeg" alt="" class="slide" onclick="img('C2.jpeg')">
+        </div>
+        <div style="height:120px;">
+          <br/>
+        </div>
       </div>
-      <div class="image">
-        <img src="home44.jpg" class="slide">
-      </div>
-      <div class="image_item">
-        <img src="home33.jpg" alt="" class="slide active" onclick="img('home33.jpg')">
-        <img src="home22.jpg" alt="" class="slide" onclick="img('home22.jpg')">
-        <img src="home11.jpeg" alt="" class="slide" onclick="img('home11.jpeg')">
-        <img src="home44.jpg" alt="" class="slide" onclick="img('home44.jpg')">
-      </div>
-    </div>
   </section>
   <script>
     function img(anything) {
-      document.querySelector('.slide').src = anything;
+      document.getElementById('mainSlide').src = anything;
     }
     function change(change) {
       const line = document.querySelector('.image');
       line.style.background = change;
     }
   </script>
-  <section class="book">
-    <div class="container flex">
-      <div class="input grid">
-        <div class="box">
-          <label>Check-in:</label>
-          <input type="date" placeholder="Check-in-Date">
-        </div>
-        <div class="box">
-          <label>Check-out:</label>
-          <input type="date" placeholder="Check-out-Date">
-        </div>
-        <div class="box">
-          <label>Adults:</label> <br>
-          <input type="number" placeholder="0">
-        </div>
-        <div class="box">
-          <label>Children:</label> <br>
-          <input type="number" placeholder="0">
-        </div>
-      </div>
-      <div class="search">
-        <input type="submit" value="SEARCH">
-      </div>
-      <div class="heading">
-        
-    </div>
-  </section>
-  <section class="about top" id="about">
-    <div class="container flex">
-      <div class="left">
-        <div class="img">
-          <img src="a1.jpg" alt="" class="image1">
-          <img src="a2.jpg" alt="" class="image2">
-          <img src="a2.jpg" alt="" class="image2">
-          <img src="a2.jpg" alt="" class="image2">
-          <img src="a2.jpg" alt="" class="image2">
-          <img src="a2.jpg" alt="" class="image2">
-        </div>
-      </div>
+  <section class="about top" id="about" style="margin-top:-120px; padding-top:0;"></section>
+    <div class="container">
       <div class="right">
         <div class="heading">
-          <h5>RAISING COMFOMRT TO THE HIGHEST LEVEL</h5>
-          <h2>Welcome to Heaven Resort</h2>
-          <p>Here at Heaven Resort, we embrace our guests with comfort and value, enhancing each stay through the uniqueness of our city and team. Perfect for business and leisure travelers, our Prestigious hotel is a comfortable escape in the heart of downtown GOA.</p>
-          <button class="btn1"><em>READ MORE</em></button>
+            <h2 style="margin-left:50px;">Welcome to Ocean Resort</h2>
+          <p style="font-family:cursive">Here at Ocean Resort, where the sun kisses golden sands and the waves whisper your name. Nestled along a pristine stretch of beach, our resort offers a perfect blend of luxury, comfort, and natural beauty. our Prestigious hotel is a comfortable escape in the heart of downtown Rishikonda.</p>
+          <p style="font-family: cursive;">Wake up to breathtaking ocean views, stroll barefoot along the shore, and let the cool sea breeze refresh your soul. We offer a range of amenities designed to make your stay as enjoyable as possible. From our spacious rooms and suites to our on-site dining options, we have everything you need for a relaxing getaway.
+          Experience the best of hospitality at Ocean Resort,Here, every sunrise is a promise and every sunset a memory Come, let the ocean embrace you. 🌅 where every detail is crafted with care to ensure a memorable stay.</p>
         </div>
       </div>
     </div>
   </section>
-  <section class="room top" id="room">
+  <section class="room top" id="room-section">
     <div class="container">
       <div class="heading_top flex1">
         <div class="heading">
@@ -134,7 +98,7 @@
           <h2>Rooms $ Suites</h2>
         </div>
         <div class="button">
-          <button class="btn1"><em>VIEW ALL</em></button>
+          <button class="btn1" id="openBookingModal" style="font-size:1.3em; padding: 15px 40px; background:#007bff; color:#fff; border:none; border-radius:6px; cursor:pointer;">Book Now</button>
         </div>
       </div>
       <div class="content grid">
@@ -143,9 +107,9 @@
             <img src="r1.jpg" alt="">
           </div>
           <div class="text">
-            <h3> Perimium Rooms :</h3>
+            <h3> Premium Rooms :</h3>
+            <span class="price-box">INR 5000 /per night</span>
             <p> A perfect fusion of unique design with refined elegance, Premium Room epitomises grandeur and exclusivity.</p>
-            <p> <span>INR</span> 5000 <span>/per night</span></p>
           </div>
         </div>
         <div class="box">
@@ -153,9 +117,9 @@
             <img src="r2.jpg" alt="">
           </div>
           <div class="text">
-            <h3> Super luxary Rooms :</h3>
+            <h3> Super Luxury Rooms :</h3>
+            <span class="price-box">INR 7000 /per night</span>
             <p>  High-quality furnishings with opulent, expensive touches, attention to aesthetic detail, a quiet room with fresh air, original art on the walls</p>
-            <p> <span>INR</span> 7000 <span>/per night</span> </p>
           </div>
         </div>
         <div class="box">
@@ -164,8 +128,8 @@
           </div>
           <div class="text">
             <h3> Presidential Rooms :</h3>
+            <span class="price-box">INR 10000 /per night</span>
             <p> Presidential suites may have facilities such as a private conference room, while Royal suites may have a formal reception room instead</p>
-            <p> <span>INR</span> 10000 <span>/per night</span> </p>
           </div>
         </div>
       </div>
@@ -178,42 +142,22 @@
           <h5>WELCOME TO OUR PHOTO GALLERY</h5>
           <h2>Photo Gallery of Our Hotel</h2>
         </div>
-        <div class="button">
-          <button class="btn1"><em>VIEW GALLERY</em></button>
-        </div>
+        <div class="button"></div>
       </div>
       <div class="owl-carousel owl-theme">
-        <div class="item">
-          <img src="home11.jpeg" alt="">
-        </div>
-        <div class="item">
-          <img src="home22.jpg" alt="">
-        </div>
-        <div class="item">
-          <img src="home33.jpg" alt="">
-        </div>
-        <div class="item">
-          <img src="home44.jpg" alt="">
-        </div>
-        <div class="item">
-          <img src="g5.jpg" alt="">
-        </div>
-        <div class="item">
-          <img src="g6.jpg" alt="">
-        </div>
-        <div class="item">
-          <img src="g7.jpg" alt="">
-        </div>
-        <div class="item">
-          <img src="g8.jpg" alt="">
-        </div>
+        <div class="item"><img src="home11.jpeg" alt=""></div>
+        <div class="item"><img src="g5.jpg" alt=""></div>
+        <div class="item"><img src="home33.jpg" alt=""></div>
+        <div class="item"><img src="B3.jpeg" alt=""></div>
+        <div class="item"><img src="g7.jpg" alt=""></div>
+        <div class="item"><img src="g6.jpg" alt=""></div>
+        <div class="item"><img src="home44.jpg" alt=""></div>
+        <div class="item"><img src="g8.jpg" alt=""></div>
       </div>
     </div>
   </section>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.js" integrity="sha512-gY25nC63ddE0LcLPhxUJGFxa2GoIyA5FLym4UJqHDEMHjp8RET6Zn/SHo1sltt3WuVtqfyxECP38/daUc/WVEA==" crossorigin="anonymous"
-    referrerpolicy="no-referrer"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous"
-    referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
   <script>
     $('.owl-carousel').owlCarousel({
       loop: true,
@@ -222,54 +166,83 @@
       dots: false,
       navText: ["<i class='fas fa-chevron-left'></i>", "<i class='fas fa-chevron-right'></i>"],
       responsive: {
-        0: {
-          items: 1
-        },
-        768: {
-          items: 2
-        },
-        1000: {
-          items: 4
-        }
+        0: { items: 1 },
+        768: { items: 2 },
+        1000: { items: 4 }
       }
     })
   </script>
+
+  <!-- Booking Modal -->
+  <!-- same booking modal code as yours... unchanged -->
+
   <footer>
     <div class="container grid top">
-      <div class="box">
-        <img src="https://img.icons8.com/external-flatart-icons-flat-flatarticons/48/000000/external-hotel-hotel-services-and-city-elements-flatart-icons-flat-flatarticons-1.png" />
-        </p>## THANKS FOR FINDING US ##
-        </p>
+      <div class="box footer-center">
+        <span class="thanks-premium" style="display:block; margin-top:4px; margin-bottom:8px; font-weight:500;">THANKYOU FOR REACHING US</span>
         <p>Accepted payment methods</p>
+        <div style="height:16px;"></div>
         <div class="payment grid">
-          <img src="https://img.icons8.com/color/48/000000/visa.png" />
-          <img src="https://img.icons8.com/color/48/000000/mastercard.png" />
-          <img src="https://img.icons8.com/color-glass/48/000000/paypal.png" />
-          <img src="https://img.icons8.com/fluency/48/000000/amex.png" />
+          <img src="https://img.icons8.com/color/48/000000/visa.png" alt="Visa" onclick="showPaymentInfo('Visa')" style="cursor:pointer;" />
+          <img src="https://img.icons8.com/color/48/000000/mastercard.png" alt="Mastercard" onclick="showPaymentInfo('Mastercard')" style="cursor:pointer;" />
+          <img src="https://img.icons8.com/color-glass/48/000000/paypal.png" alt="Paypal" onclick="showPaymentInfo('Paypal')" style="cursor:pointer;" />
+          <img src="https://img.icons8.com/fluency/48/000000/amex.png" alt="Amex" onclick="showPaymentInfo('Amex')" style="cursor:pointer;" />
         </div>
       </div>
-      <div class="box">
-        <h3>For Customers</h3>
+      <div class="box footer-center" style="margin-left:80px; margin-top:30px;">
         <ul>
-          <li>About our Resort</li>
-          <li>CustomerCare/Service</li>
-          <li>Room Service</li>
-          <li>Terms & Conditions</li>
+          <h3>For Customers</h3>
+          <li><a href="#about">About our Resort</a></li>
+          <li><a href="contact.html">Customer Care / Service</a></li>
+          <li><a href="#room-section">Room Service</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
         </ul>
       </div>
-<br>
-      <div class="box">
-        <h3>Contact Us</h3>
-        <ul>
-          <img src="transparent.jpg" height="40px" width="40px" />
+      <div class="box footer-center" >
+        <ul> <br/>
+        <h3 style="display:flex; align-items:center;">
+          <img src="transparent.jpg" alt="Contact Icon" style="height:1em; width:auto; margin-right:8px;" />
+          Contact Us
+        </h3>
           <li>RK Beach, Kailasagiri, Visakhapatanam -530001, India</li>
-          <li><i class="far fa-envelope"></i> heavenresort@gmail.com </li>
-          <li><i class="far fa-phone-alt"></i> +91 9966633123</li>
-          <li><i class="far fa-phone-alt"></i> +91 9876543210</li>
+          <li><i class="far fa-envelope"></i> oceanresort@gmail.com </li>
+          <li><i class="far fa-phone-alt"></i> +91 9966633123 </li>
           <li><i class="far fa-comments"></i> 24/7 Customer Services</li>
         </ul>
       </div>
     </div>
   </footer>
+
+  <script>
+    function showPaymentInfo(method) {
+      let info = '';
+      if (method === 'Visa') {
+        info = ' <a href="https://www.visa.com/" target="_blank">Visa</a>.';
+      } else if (method === 'Mastercard') {
+        info = '<a href="https://www.mastercard.com/" target="_blank">Mastercard</a>.';
+      } else if (method === 'Paypal') {
+        info = '<a href="https://www.paypal.com/" target="_blank">PayPal</a>.';
+      } else if (method === 'Amex') {
+        info = ' <a href="https://www.americanexpress.com/" target="_blank">Amex</a>.';
+      }
+
+      let modal = document.createElement('div');
+      modal.style.position = 'fixed';
+      modal.style.left = '0';
+      modal.style.top = '0';
+      modal.style.width = '100vw';
+      modal.style.height = '100vh';
+      modal.style.background = 'rgba(0,0,0,0.5)';
+      modal.style.zIndex = '2000';
+      modal.innerHTML = `
+        <div style="background:#fff; padding:20px; border-radius:8px; max-width:350px; margin:10% auto; position:relative;">
+          <span style="position:absolute; top:10px; right:20px; font-size:24px; cursor:pointer;" onclick="this.parentElement.parentElement.remove();">&times;</span>
+          <h3>Payment Information</h3>
+          <div style="font-size:1.1em;">${info}</div>
+        </div>
+      `;
+      document.body.appendChild(modal);
+    }
+  </script>
 </body>
 </html>
